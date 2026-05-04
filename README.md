@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🏠 StudentHousing Locator
 
-# Run and deploy your AI Studio app
+[![Deployed with Vercel](https://vercel.com/button)](https://vercel.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-This contains everything you need to run your app locally.
+A sleek, modern web application designed to help students find and manage housing accommodations near campus. Built for speed, responsiveness, and a seamless user experience.
 
-View your app in AI Studio: https://ai.studio/apps/e0690047-3188-41ba-a35b-22c0b4b02760
+---
 
-## Run Locally
+## ✨ Features
 
-**Prerequisites:**  Node.js
+* **Centralized Dashboard:** A clean UI for browsing and managing listings.
+* **Intuitive Navigation:** Seamless transitions between search, details, and user profiles.
+* **Modern Layout:** Includes optimized Header, Footer, and Navigation components.
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠️ Tech Stack
+
+* **Framework:** Next.js
+* **Deployment:** Vercel
+* **Styling:** CSS
+* **Icons:** Lucide React
+
+---
