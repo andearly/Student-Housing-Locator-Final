@@ -1,6 +1,6 @@
 # 🏠 Student Housing Locator
 
-[![Deployed with Vercel](https://vercel.com/button)](https://vercel.com/)
+[![Deployed with Vercel](https://vercel.com/button)](https://studnet-iota.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A sleek, modern web application designed to help students find and manage housing accommodations near campus. Built for speed, responsiveness, and a seamless user experience.
