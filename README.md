@@ -1,4 +1,4 @@
-# 🏠 StudentHousing Locator
+# 🏠 Student Housing Locator
 
 [![Deployed with Vercel](https://vercel.com/button)](https://vercel.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
